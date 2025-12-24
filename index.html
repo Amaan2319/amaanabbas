@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amaanabbas Saiyed | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; color: #f8fafc; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .gradient-border { border: 1px solid transparent; background: linear-gradient(#020617, #020617) padding-box, linear-gradient(90deg, #10b981, #3b82f6) border-box; }
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.1) 0%, transparent 50%); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 glass py-5 px-8 flex justify-between items-center">
+        <div class="text-xl font-extrabold tracking-tighter text-emerald-500 underline decoration-2 underline-offset-4">AS</div>
+        <div class="hidden md:flex gap-8 text-sm font-semibold tracking-wide uppercase">
+            <a href="#home" class="hover:text-emerald-400 transition">Home</a>
+            <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+            <a href="#about" class="hover:text-emerald-400 transition">About</a>
+        </div>
+        <a href="mailto:amanabbassaiyed@gmail.com" class="text-xs bg-emerald-600 px-5 py-2 rounded-full hover:bg-emerald-500 transition">HIRE ME</a>
+    </nav>
+
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center px-6 hero-gradient pt-20">
+        <div data-aos="zoom-in" class="relative mb-8">
+            <div class="absolute -inset-1 bg-gradient-to-r from-emerald-500 to-blue-500 rounded-full blur opacity-30 animate-pulse"></div>
+            <img src="amaan-portfolio.jpg" alt="Amaanabbas Saiyed" class="relative w-40 h-40 rounded-full object-cover border-4 border-slate-900 shadow-2xl">
+        </div>
+
+        <h1 data-aos="fade-up" class="text-4xl md:text-7xl font-extrabold text-center mb-4 tracking-tight">
+            AMAANABBAS <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-500">SAIYED</span>
+        </h1>
+        
+        <div class="text-xl md:text-2xl text-slate-400 font-light mb-8 h-8" id="typewriter"></div>
+
+        <p data-aos="fade-up" data-aos-delay="200" class="max-w-xl text-center text-slate-400 leading-relaxed mb-10">
+            Full-stack developer specializing in the MERN stack. Building modern, problem-solving applications from Ahmedabad.
+        </p>
+
+        <div data-aos="fade-up" data-aos-delay="400" class="flex gap-4">
+            <a href="#projects" class="gradient-border px-8 py-3 rounded-xl font-bold hover:scale-105 transition-transform">View Work</a>
+            <a href="https://github.com/amaan2319" target="_blank" class="bg-slate-800 px-8 py-3 rounded-xl font-bold hover:bg-slate-700 transition flex items-center gap-2">
+        <i class="fab fa-github text-xl"></i> GitHub
+    </a>
+          </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 data-aos="fade-right" class="text-3xl font-bold mb-16 inline-block border-b-4 border-emerald-500 pb-2">Selected Projects</h2>
+        
+        <div class="grid md:grid-cols-2 gap-10">
+            <div data-aos="fade-up" class="glass rounded-3xl p-1 hover:shadow-[0_0_30px_rgba(16,185,129,0.1)] transition-all group">
+                <div class="bg-slate-900 rounded-[calc(1.5rem-1px)] p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-emerald-500/10 rounded-2xl"><i class="fas fa-blog text-emerald-500 text-2xl"></i></div>
+                        <a href="https://mern-blog-zeta-two.vercel.app/" class="text-slate-500 hover:text-white transition"><i class="fas fa-arrow-up-right-from-square text-xl"></i></a>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">MERN Blog Platform </h3>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">A full-stack blogging platform. Users can register, log in, and perform full CRUD operations on posts.</p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] bg-slate-800 px-3 py-1 rounded-full text-slate-300 font-bold uppercase tracking-wider">MongoDB</span>
+                        <span class="text-[10px] bg-slate-800 px-3 py-1 rounded-full text-slate-300 font-bold uppercase tracking-wider">React</span>
+                        <span class="text-[10px] bg-slate-800 px-3 py-1 rounded-full text-slate-300 font-bold uppercase tracking-wider">Node.js</span>
+                    </div>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200" class="glass rounded-3xl p-1 hover:shadow-[0_0_30px_rgba(59,130,246,0.1)] transition-all group">
+                <div class="bg-slate-900 rounded-[calc(1.5rem-1px)] p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="p-3 bg-blue-500/10 rounded-2xl"><i class="fas fa-shopping-cart text-blue-500 text-2xl"></i></div>
+                        <a href="https://amazekart-162bb.web.app/" class="text-slate-500 hover:text-white transition"><i class="fas fa-arrow-up-right-from-square text-xl"></i></a>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">E-commerce Store </h3>
+                    <p class="text-slate-400 text-sm mb-6 leading-relaxed">Integrated with Firebase for authentication. Uses Redux Toolkit and Tailwind CSS for the frontend.</p>
+                    <div class="flex gap-2 flex-wrap">
+                        <span class="text-[10px] bg-slate-800 px-3 py-1 rounded-full text-slate-300 font-bold uppercase tracking-wider">React</span>
+                        <span class="text-[10px] bg-slate-800 px-3 py-1 rounded-full text-slate-300 font-bold uppercase tracking-wider">Firebase</span>
+                        <span class="text-[10px] bg-slate-800 px-3 py-1 rounded-full text-slate-300 font-bold uppercase tracking-wider">Redux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="about" class="py-20 px-6 border-t border-slate-900">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Let's build something <span class="text-emerald-500">together</span>.</h2>
+            <p class="text-slate-400 mb-10">Currently seeking an internship or junior developer role.</p>
+            <div class="flex flex-wrap justify-center gap-6 text-slate-400">
+                <a href="tel:6354824270" class="hover:text-emerald-400 transition"><i class="fas fa-phone mr-2"></i> +91 6354824270 </a>
+                <a href="mailto:amanabbassaiyed@gmail.com" class="hover:text-emerald-400 transition"><i class="fas fa-envelope mr-2"></i> amanabbassaiyed@gmail.com</a>
+            </div>
+            <div class="mt-12 text-xs text-slate-600 uppercase tracking-widest">
+                © 2024 Amaanabbas Saiyed | Vatva, Ahmedabad 
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        new Typewriter('#typewriter', {
+          strings: ['Full Stack Developer ', 'React.js Developer ', 'MERN Stack Enthusiast '],
+          autoStart: true,
+          loop: true,
+        });
+    </script>
+</body>
+</html>
